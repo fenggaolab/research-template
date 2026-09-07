@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "This citation describes the template only. Replace the title and authors with the actual project metadata before citing a generated repository."
+title: "gflab research repository template"
+type: software
+authors:
+  - name: "FengGao Lab contributors"
+repository-code: "https://github.com/gflab/research-template"
+license: MIT
