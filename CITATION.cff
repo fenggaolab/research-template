@@ -5,4 +5,4 @@ type: software
 authors:
   - name: "FengGao Lab contributors"
 repository-code: "https://github.com/gflab/research-template"
-license: MIT
+license: Apache-2.0

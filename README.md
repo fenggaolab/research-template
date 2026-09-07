@@ -1,37 +1,43 @@
-# 研究项目模板
+# Research Repository Template
 
-用于 gflab 的论文代码、研究工具和软件包。点击 **Use this template → Create a new repository**，Owner 选择 `gflab`，按项目需要选择公开或私有。创建者可直接添加合作者，不需要统一的审批流程。
+A starting point for research code, scientific software, and packages maintained by gflab. Select **Use this template > Create a new repository**, choose `gflab` as the owner, and select public or private visibility as appropriate. Project maintainers can add collaborators directly.
 
-创建后把本文件改成项目介绍，更新 `CITATION.cff` 的项目名称与真实作者。下面的示例只用于验证环境和目录结构，可以直接替换或删除。
+After creating a repository, replace this README with the project description and update `CITATION.cff` with the project title, actual authors, and repository URL. Documentation and other default project materials use professional academic English. The example below demonstrates the repository structure and can be replaced or removed.
 
-## 最小运行示例
+## Minimal Example
 
-需要 Python 3.10 或以上，无第三方依赖。在仓库根目录运行：
+Python 3.10 or later is required. No third-party dependencies are needed. Run the following command from the repository root:
 
 ```sh
 python3 examples/summarize.py --input examples/toy.csv
 ```
 
-预期输出：`{"count": 4, "mean": 2.5}`。输入是四行人工合成数据，不代表医学或科研结果。GitHub Actions 会运行同一示例；它不证明项目的科学有效性或论文已被复现。
+Expected output: `{"count": 4, "mean": 2.5}`. The input contains four synthetic observations and does not represent clinical data or a research finding. GitHub Actions runs the same example; a successful run establishes that the example executes, not that a scientific result has been validated or reproduced.
 
-换成自己的分析后，在这里写明安装命令、数据获取方式、最小运行命令、预期结果，以及必要的硬件和大致耗时。Python 或 R 的依赖文件按实际技术栈添加即可。
+For your project, document installation, data access, a minimal execution command, expected outputs, and relevant hardware requirements and approximate runtime. Add dependency files appropriate to the implementation language and environment.
 
-## 论文与版本
+## Associated Publication and Versions
 
-补充论文题目、链接或 DOI，以及对应的 Release/tag。尚未发表可以直接注明。持续更新的软件沿用同一仓库，论文对应版本单独保留。
+Provide the publication title, link or DOI, and the corresponding release or tag. State explicitly when a manuscript has not yet been published. Maintain ongoing software development in the same repository while retaining the version associated with each publication.
 
-## 维护与协作
+## Maintenance and Contributions
 
-填写主要维护人、GitHub 联系方式和接手联系人；说明当前是开发中、持续维护或仅保留复现。合作者可直接提交，小型项目无需强制 PR；较大改动可用 PR 讨论。外部用户可通过 Issues 提问。
+Identify the primary maintainer, a GitHub contact, and a colleague who can assume maintenance. Indicate whether the project is under development, actively maintained, or retained for reproducibility.
 
-## 数据、模型与复现范围
+Collaborators may commit directly for routine work. Use pull requests when discussion or review would be useful; small projects do not require a mandatory review process. External users can raise questions through Issues.
 
-说明哪些结果可以复现、哪些依赖受限数据或外部模型。真实患者数据不放在 GitHub（包括私有仓库）；提供公开、合成或合规授权的数据获取途径。大型模型和数据放在合适的外部存储，在这里记录版本、链接和必要的校验值。
+## Data, Models, and Reproducibility
 
-## 许可证
+Describe which results can be reproduced and which depend on restricted data, external models, or specific computational resources. Do not upload patient-level data to GitHub, including private repositories. Provide access instructions for public, synthetic, or appropriately authorized data instead.
 
-模板本身采用 MIT，见 [LICENSE](LICENSE)。新项目继承该文件；发布前按实际代码权属和依赖要求确认是否沿用，必要时替换并更新版权信息。数据和模型的授权单独说明，不能自动套用代码许可证。
+Store large datasets and model weights in suitable external repositories. Record their versions, access links, and checksums where needed to identify the exact artifacts used.
 
-## 发布
+## License
 
-参见实验室的[轻量发布指南](https://github.com/gflab/.github/blob/main/PUBLISHING.md)。GitHub Packages/GHCR、PyPI 和 CRAN 各按目标生态发布；不用为了统一入口更换安装方式。
+Lab open-source code and software packages use the Apache License, Version 2.0 (`Apache-2.0`) by default. This template is distributed under that license; see [LICENSE](LICENSE). Retain this default for new projects and update the copyright attribution as appropriate. Preserve applicable third-party licenses and notices, and respect any different requirements imposed by upstream code or dependencies. Specify data and model licenses separately.
+
+Copyright 2026 FengGao Lab contributors. Licensed under the Apache License, Version 2.0.
+
+## Publishing
+
+See the lab's [Research Software Publishing Guide](https://github.com/gflab/.github/blob/main/PUBLISHING.md). Use the distribution channel appropriate to the software ecosystem, such as PyPI, CRAN, or GitHub Packages/GHCR.
