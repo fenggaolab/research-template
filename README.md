@@ -1,6 +1,6 @@
 # Research Repository Template
 
-A starting point for research code, scientific software, and packages maintained by gflab. Select **Use this template > Create a new repository**, choose `gflab` as the owner, and select public or private visibility as appropriate. Project maintainers can add collaborators directly.
+A starting point for research code, scientific software, and packages maintained by fenggaolab. Select **Use this template > Create a new repository**, choose `fenggaolab` as the owner, and select public or private visibility as appropriate. Project maintainers can add collaborators directly.
 
 After creating a repository, replace this README with the project description and update `CITATION.cff` with the project title, actual authors, and repository URL. Documentation and other default project materials use professional academic English. The example below demonstrates the repository structure and can be replaced or removed.
 
@@ -40,4 +40,4 @@ Copyright 2026 FengGao Lab contributors. Licensed under the Apache License, Vers
 
 ## Publishing
 
-See the lab's [Research Software Publishing Guide](https://github.com/gflab/.github/blob/main/PUBLISHING.md). Use the distribution channel appropriate to the software ecosystem, such as PyPI, CRAN, or GitHub Packages/GHCR.
+See the lab's [Research Software Publishing Guide](https://github.com/fenggaolab/.github/blob/main/PUBLISHING.md). Use the distribution channel appropriate to the software ecosystem, such as PyPI, CRAN, or GitHub Packages/GHCR.

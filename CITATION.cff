@@ -4,5 +4,5 @@ title: "gflab research repository template"
 type: software
 authors:
   - name: "FengGao Lab contributors"
-repository-code: "https://github.com/gflab/research-template"
+repository-code: "https://github.com/fenggaolab/research-template"
 license: Apache-2.0
