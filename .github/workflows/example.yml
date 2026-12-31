@@ -2,6 +2,7 @@ name: Example smoke check
 
 on:
   push:
+    branches: [main]
     paths:
       - 'examples/**'
       - '.github/workflows/example.yml'
@@ -14,11 +15,17 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+
 jobs:
   example:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       - name: Run synthetic example
         run: python3 examples/summarize.py --input examples/toy.csv
