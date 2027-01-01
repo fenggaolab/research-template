@@ -28,4 +28,6 @@ jobs:
         with:
           persist-credentials: false
       - name: Run synthetic example
-        run: python3 examples/summarize.py --input examples/toy.csv
+        run: |
+          python3 examples/summarize.py --input examples/toy.csv
+          python3 -m unittest examples/test_summarize.py
